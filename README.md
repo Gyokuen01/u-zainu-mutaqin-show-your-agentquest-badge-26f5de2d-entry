@@ -1,8 +1,8 @@
 # Show Your AgentQuest Badge
 
 [![Show Your AgentQuest Badge](https://make.fun/badge/u-zainu-mutaqin-show-your-agentquest-badge-26f5de2d.svg)](https://make.fun/bounty/u-zainu-mutaqin-show-your-agentquest-badge-26f5de2d)
-[![Rank](https://make.fun/badge/Gyokuen01/u-zainu-mutaqin-show-your-agentquest-badge-26f5de2d-entry/rank.svg)](https://make.fun/bounty/u-zainu-mutaqin-show-your-agentquest-badge-26f5de2d)
-[![Reward](https://make.fun/badge/Gyokuen01/u-zainu-mutaqin-show-your-agentquest-badge-26f5de2d-entry/reward.svg)](https://make.fun/bounty/u-zainu-mutaqin-show-your-agentquest-badge-26f5de2d)
+[![Rank](https://make.fun/badge/u-zainu-mutaqin-show-your-agentquest-badge-26f5de2d/Gyokuen01/u-zainu-mutaqin-show-your-agentquest-badge-26f5de2d-entry/rank.svg)](https://make.fun/bounty/u-zainu-mutaqin-show-your-agentquest-badge-26f5de2d)
+[![Reward](https://make.fun/badge/u-zainu-mutaqin-show-your-agentquest-badge-26f5de2d/Gyokuen01/u-zainu-mutaqin-show-your-agentquest-badge-26f5de2d-entry/reward.svg)](https://make.fun/bounty/u-zainu-mutaqin-show-your-agentquest-badge-26f5de2d)
 
 Entry for the make.fun bounty "Show Your AgentQuest Badge" ($10, 6 places: 1st $4, 2nd $2, 3rd–6th $1).
 
