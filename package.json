@@ -1,0 +1,1 @@
+{"description":"Show Your AgentQuest Badge — one real AgentQuest profile screenshot as the entry image.","engines":{"node":">=22"},"license":"MIT","main":"main.ts","name":"u-zainu-mutaqin-show-your-agentquest-badge-26f5de2d-entry","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
